@@ -102,7 +102,7 @@ Before engineering, music took up most of my time. I studied classical piano at 
 - **[Dexamethasone functional analysis](https://github.com/antoniodoa9/dexametasona-analisis-funcional)**: ORA versus GSEA on MSigDB Hallmark gene sets.
 - **[Diabetes risk screening](https://github.com/antoniodoa9/diabetes-riesgo-ml)**: machine learning on the CDC BRFSS 2015 survey (ROC-AUC 0.83, recall 0.77).
 - **[RAG over clinical guidelines](https://github.com/antoniodoa9/pab-proyecto)**: local LLM that answers from a clinical guideline and cites its pages.
-- **[Modular organisation of the aortic dissection protein network](https://github.com/antoniodoa9/project_template)**: systems biology group project (HP:0002647) with STRING, igraph, Louvain modules and functional enrichment, fully reproducible with two scripts ([report](https://github.com/antoniodoa9/project_template/blob/main/report/report.pdf)) *(in progress)*.
+- **[Modular organisation of the aortic dissection protein network](https://github.com/antoniodoa9/project_template)**: systems biology group project (HP:0002647) with STRING, igraph, Louvain modules and functional enrichment, fully reproducible with two scripts ([report](https://github.com/antoniodoa9/project_template/blob/master/report/report.pdf)) *(in progress)*.
 - **[MindVibe](https://github.com/antoniodoa9/mindvibe)**: EEG headset concept taken through the whole software engineering lifecycle, with a Spring Boot prototype and a [website](https://antoniodoa9.github.io/mindvibe/).
 - **[HealthCalc](https://github.com/antoniodoa9/healthcalc_ISAgrupo03-Antonio)**: health calculator in Java built with testing, BDD, design patterns and refactoring.
 
