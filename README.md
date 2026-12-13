@@ -10,6 +10,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/antoniodoa9" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=plastic&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZmZmZiI%2BPHBhdGggZD0iTTE5IDNhMiAyIDAgMCAxIDIgMnYxNGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY1YTIgMiAwIDAgMSAyLTJoMTRtLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMjggMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43NU02Ljg4IDguNTZhMS42OCAxLjY4IDAgMCAwIDEuNjgtMS42OGMwLS45My0uNzUtMS42OS0xLjY4LTEuNjlhMS42OSAxLjY5IDAgMCAwLTEuNjkgMS42OWMwIC45My43NiAxLjY4IDEuNjkgMS42OG0xLjM5IDkuOTR2LTguMzdINS41djguMzdoMi43N3oiLz48L3N2Zz4%3D&logoColor=white" width="107" alt="LinkedIn"/></a> &nbsp;
+  <a href="https://huggingface.co/antoniodoa9" target="_blank"><img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=plastic&logo=huggingface&logoColor=000000" width="132" alt="Hugging Face"/></a> &nbsp;
   <a href="mailto:antoniosanchezdona9@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=plastic&logo=gmail&logoColor=white" width="90" alt="Gmail"/></a> &nbsp;
   <a href="https://t.me/antoniodoa9" target="_blank"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=plastic&logo=telegram&logoColor=white" width="116" alt="Telegram"/></a> &nbsp;
   <a href="https://www.instagram.com/antoniodoa9/" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=plastic&logo=instagram&logoColor=white" width="123" alt="Instagram"/></a> &nbsp;
@@ -26,7 +27,7 @@ Before engineering, music took up most of my time. I studied classical piano at 
 
 - 🏆 **First of my year** in Health Engineering at the University of Málaga.
 - 🎓 **Degree**: Health Engineering at UMA (Biomedical Engineering track completed, Bioinformatics track in progress; 8.81/10 average, 22 honours grades so far).
-- 🔬 **Final degree project**: Predicting molecular alterations in lung cancer from H&E slides with pathology foundation models *(in progress)*.
+- 🔬 **Final degree project**: Predicting molecular alterations in lung cancer from H&E slides with pathology foundation models *(in progress; [model and paper collection on Hugging Face](https://huggingface.co/collections/antoniodoa9/pathology-foundation-models-luad-molecular-prediction-6b1ecda33b1621cfd5c6c3dd))*.
 - 🤝 **Mentoring**: Peer mentor for first-year students at the **ETSI Informática** since 2024.
 - 📜 **Additional training**: NVIDIA DLI *Fundamentals of Accelerated Computing with Modern CUDA C++*.
 - 🎹 **Music**: Professional Piano Degree, Extraordinary Award from the Junta de Andalucía, *matrícula de honor* and Santa Cecilia award.
@@ -94,6 +95,12 @@ Before engineering, music took up most of my time. I studied classical piano at 
   <b><a href="https://antoniodoa9.github.io/mindvibe/">MindVibe website</a></b>: an EEG headset concept that adapts music to your emotional state, with a working demo of the admin panel
 </p>
 
+<h2 align="center">Hugging Face: models, datasets and live demos</h2>
+
+- **[Spanish Clinical ALK Biomarker NER Demo](https://huggingface.co/spaces/antoniodoa9/es-clinical-ner-alk-demo)**: browser demo (`Transformers.js` + `q8` ONNX, running locally in the browser) comparing fine-tuned [`mBERT`](https://huggingface.co/antoniodoa9/mbert-es-clinical-ner-alk) (F1 0.8267 best single checkpoint; 5-seed voting checkpoints in `seeds/`) and lightweight [`DistilBETO`](https://huggingface.co/antoniodoa9/distilbeto-es-clinical-ner-alk) (66.7M parameters) for context-dependent `ALK-POS` / `ALK-NEG` detection in Spanish lung cancer clinical notes.
+- **[Aortic Dissection (HP:0002647) PPI Network Explorer](https://huggingface.co/spaces/antoniodoa9/aortic-dissection-network-explorer)**: interactive network explorer and [curated dataset (`CC BY-SA 4.0`, 9 tables)](https://huggingface.co/datasets/antoniodoa9/aortic-dissection-hp0002647-ppi-network) built with Nicolás Sánchez Alonso, Aitana Nieto Reus and Eva Lucía López Porras from HPO, STRING 12.5, GO and ChEMBL 37.
+- **Collections**: [Pathology Foundation Models (LUAD Molecular Prediction)](https://huggingface.co/collections/antoniodoa9/pathology-foundation-models-luad-molecular-prediction-6b1ecda33b1621cfd5c6c3dd) and [Spanish Clinical NLP (Models & ALK NER)](https://huggingface.co/antoniodoa9/collections).
+
 <details>
 <summary><b>More projects (7)</b></summary>
 <br>
@@ -102,7 +109,7 @@ Before engineering, music took up most of my time. I studied classical piano at 
 - **[Dexamethasone functional analysis](https://github.com/antoniodoa9/dexametasona-analisis-funcional)**: ORA versus GSEA on MSigDB Hallmark gene sets.
 - **[Diabetes risk screening](https://github.com/antoniodoa9/diabetes-riesgo-ml)**: machine learning on the CDC BRFSS 2015 survey (ROC-AUC 0.83, recall 0.77).
 - **[RAG over clinical guidelines](https://github.com/antoniodoa9/pab-proyecto)**: local LLM that answers from a clinical guideline and cites its pages.
-- **[Modular organisation of the aortic dissection protein network](https://github.com/antoniodoa9/project_template)**: systems biology group project (HP:0002647) with STRING, igraph, Louvain modules and functional enrichment, fully reproducible with two scripts ([report](https://github.com/antoniodoa9/project_template/blob/master/report/report.pdf)) *(in progress)*.
+- **[Modular organisation of the aortic dissection protein network](https://github.com/antoniodoa9/project_template)**: systems biology group project (HP:0002647) with STRING 12.5, igraph, Louvain modules (Q = 0.432), null-model validation, RWR and DeepWalk candidate prioritization, GO enrichment and ChEMBL 37 drug mapping ([report](https://github.com/antoniodoa9/project_template/blob/master/report/report.pdf), [slides](https://github.com/antoniodoa9/project_template/blob/master/presentation/presentacion.pdf), [dataset](https://huggingface.co/datasets/antoniodoa9/aortic-dissection-hp0002647-ppi-network), [live explorer](https://huggingface.co/spaces/antoniodoa9/aortic-dissection-network-explorer)).
 - **[MindVibe](https://github.com/antoniodoa9/mindvibe)**: EEG headset concept taken through the whole software engineering lifecycle, with a Spring Boot prototype and a [website](https://antoniodoa9.github.io/mindvibe/).
 - **[HealthCalc](https://github.com/antoniodoa9/healthcalc_ISAgrupo03-Antonio)**: health calculator in Java built with testing, BDD, design patterns and refactoring.
 
@@ -134,10 +141,15 @@ Most repositories are documented in Spanish, with a short English summary at the
 
 <p align="center">
   <b>🤖 Data science and AI</b><br>
+  <a href="https://pytorch.org"><img src="https://img.shields.io/badge/PyTorch-0F172A?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch"/></a>
+  <a href="https://huggingface.co"><img src="https://img.shields.io/badge/Hugging%20Face-0F172A?style=flat-square&logo=huggingface&logoColor=white" alt="Hugging Face"/></a>
+  <a href="https://onnx.ai"><img src="https://img.shields.io/badge/ONNX-0F172A?style=flat-square&logo=onnx&logoColor=white" alt="ONNX"/></a>
   <a href="https://scikit-learn.org"><img src="https://img.shields.io/badge/scikit--learn-0F172A?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn"/></a>
   <a href="https://pandas.pydata.org"><img src="https://img.shields.io/badge/pandas-0F172A?style=flat-square&logo=pandas&logoColor=white" alt="pandas"/></a>
   <a href="https://spacy.io"><img src="https://img.shields.io/badge/spaCy-0F172A?style=flat-square&logo=spacy&logoColor=white" alt="spaCy"/></a>
   <a href="https://www.nltk.org"><img src="https://img.shields.io/badge/NLTK-0F172A?style=flat-square" alt="NLTK"/></a>
+  <a href="https://lifelines.readthedocs.io"><img src="https://img.shields.io/badge/lifelines-0F172A?style=flat-square" alt="lifelines"/></a>
+  <a href="https://scikit-survival.readthedocs.io"><img src="https://img.shields.io/badge/scikit--survival-0F172A?style=flat-square" alt="scikit-survival"/></a>
   <a href="https://www.langchain.com"><img src="https://img.shields.io/badge/LangChain-0F172A?style=flat-square&logo=langchain&logoColor=white" alt="LangChain"/></a>
   <a href="https://www.trychroma.com"><img src="https://img.shields.io/badge/ChromaDB-0F172A?style=flat-square" alt="ChromaDB"/></a>
   <a href="https://ollama.com"><img src="https://img.shields.io/badge/Ollama-0F172A?style=flat-square&logo=ollama&logoColor=white" alt="Ollama"/></a>
@@ -155,6 +167,9 @@ Most repositories are documented in Spanish, with a short English summary at the
   <a href="https://bioconductor.org/packages/limma/"><img src="https://img.shields.io/badge/limma-0F172A?style=flat-square" alt="limma"/></a>
   <a href="https://bioconductor.org/packages/clusterProfiler/"><img src="https://img.shields.io/badge/clusterProfiler-0F172A?style=flat-square" alt="clusterProfiler"/></a>
   <a href="https://string-db.org"><img src="https://img.shields.io/badge/STRINGdb-0F172A?style=flat-square" alt="STRINGdb"/></a>
+  <a href="https://igraph.org"><img src="https://img.shields.io/badge/igraph-0F172A?style=flat-square" alt="igraph"/></a>
+  <a href="https://hpo.jax.org"><img src="https://img.shields.io/badge/HPO-0F172A?style=flat-square" alt="HPO"/></a>
+  <a href="https://www.ebi.ac.uk/chembl/"><img src="https://img.shields.io/badge/ChEMBL-0F172A?style=flat-square" alt="ChEMBL"/></a>
   <a href="https://gseapy.readthedocs.io"><img src="https://img.shields.io/badge/gseapy-0F172A?style=flat-square" alt="gseapy"/></a>
   <a href="https://cran.r-project.org/package=rentrez"><img src="https://img.shields.io/badge/rentrez-0F172A?style=flat-square" alt="rentrez"/></a>
   <a href="https://en.wikipedia.org/wiki/Sanger_sequencing"><img src="https://img.shields.io/badge/Sanger%20sequencing-0F172A?style=flat-square" alt="Sanger sequencing"/></a>
@@ -174,14 +189,20 @@ Most repositories are documented in Spanish, with a short English summary at the
 </p>
 
 <p align="center">
-  <b>🗄️ Databases</b><br>
+  <b>🗄️ Databases and health standards</b><br>
   <a href="https://www.oracle.com/database/"><img src="https://img.shields.io/badge/Oracle%20SQL-0F172A?style=flat-square&logo=oracle&logoColor=white" alt="Oracle SQL"/></a>
   <a href="https://www.oracle.com/database/technologies/appdev/plsql.html"><img src="https://img.shields.io/badge/PL/SQL-0F172A?style=flat-square&logo=oracle&logoColor=white" alt="PL/SQL"/></a>
   <a href="https://www.mysql.com"><img src="https://img.shields.io/badge/MySQL-0F172A?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/></a>
   <a href="https://www.microsoft.com/sql-server"><img src="https://img.shields.io/badge/SQL%20Server-0F172A?style=flat-square" alt="SQL Server"/></a>
   <a href="https://www.mongodb.com"><img src="https://img.shields.io/badge/MongoDB-0F172A?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB"/></a>
   <a href="https://exist-db.org"><img src="https://img.shields.io/badge/XQuery%20%28eXist--db%29-0F172A?style=flat-square" alt="XQuery (eXist-db)"/></a>
-  <a href="https://www.hl7.org"><img src="https://img.shields.io/badge/HL7-0F172A?style=flat-square" alt="HL7"/></a>
+  <a href="https://www.w3.org/TR/xslt/"><img src="https://img.shields.io/badge/XSLT-0F172A?style=flat-square" alt="XSLT"/></a>
+  <a href="https://www.hl7.org/fhir/"><img src="https://img.shields.io/badge/HL7%20FHIR%20R4-0F172A?style=flat-square" alt="HL7 FHIR R4"/></a>
+  <a href="https://www.snomed.org"><img src="https://img.shields.io/badge/SNOMED%20CT-0F172A?style=flat-square" alt="SNOMED CT"/></a>
+  <a href="https://www.w3.org/OWL/"><img src="https://img.shields.io/badge/RDF%20/%20OWL-0F172A?style=flat-square" alt="RDF / OWL"/></a>
+  <a href="https://www.w3.org/TR/sparql11-query/"><img src="https://img.shields.io/badge/SPARQL-0F172A?style=flat-square" alt="SPARQL"/></a>
+  <a href="https://protege.stanford.edu"><img src="https://img.shields.io/badge/Prot%C3%A9g%C3%A9-0F172A?style=flat-square" alt="Protégé"/></a>
+  <a href="https://virtuoso.openlinksw.com"><img src="https://img.shields.io/badge/Virtuoso-0F172A?style=flat-square" alt="Virtuoso"/></a>
 </p>
 
 <p align="center">
